@@ -317,3 +317,5 @@ This project is created for educational/assignment purposes.
 
 **Note**: This project uses mock data and is intended for demonstration purposes. For production use, replace mock data with actual database integration and implement proper authentication.
 
+#   c h a t g p t - s t y l e - c h a t - a p p  
+ 
